@@ -1,0 +1,128 @@
+[
+  {
+    "Codigo": "412421",
+    "Fabricante": "Samsung",
+    "Velocidade": "2.0",
+    "Nucleos": "10",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "93881",
+    "Fabricante": "Motorola",
+    "Velocidade": "2.5",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "238218",
+    "Fabricante": "Apple",
+    "Velocidade": "2",
+    "Nucleos": "12",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "9439329",
+    "Fabricante": "Sony",
+    "Velocidade": "2.6",
+    "Nucleos": "8",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "415125",
+    "Fabricante": "Samsung",
+    "Velocidade": "2.6",
+    "Nucleos": "10",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "516666",
+    "Fabricante": "Apple",
+    "Velocidade": "2.8",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "910294",
+    "Fabricante": "Motorola",
+    "Velocidade": "2.8",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "51566",
+    "Fabricante": "Google",
+    "Velocidade": "2.5",
+    "Nucleos": "8",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "21111",
+    "Fabricante": "Google",
+    "Velocidade": "2.8",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "524222",
+    "Fabricante": "Xiaomi",
+    "Velocidade": "2.5",
+    "Nucleos": "8",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "211111",
+    "Fabricante": "Xiaomi",
+    "Velocidade": "2.8",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "41244",
+    "Fabricante": "One Plus",
+    "Velocidade": "2.8",
+    "Nucleos": "8",
+    "Armazenamento": "128"
+  },
+  {
+    "Codigo": "4333",
+    "Fabricante": "One Plus",
+    "Velocidade": "2.8",
+    "Nucleos": "10",
+    "Armazenamento": "256"
+  },
+  {
+    "Codigo": "56666",
+    "Fabricante": "One Plus",
+    "Velocidade": "2.8",
+    "Nucleos": "12",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "45112",
+    "Fabricante": "Motorola",
+    "Velocidade": "3.0",
+    "Nucleos": "16",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "66112",
+    "Fabricante": "Samsung",
+    "Velocidade": "3.1",
+    "Nucleos": "16",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "566677",
+    "Fabricante": "Apple",
+    "Velocidade": "3.2",
+    "Nucleos": "16",
+    "Armazenamento": "512"
+  },
+  {
+    "Codigo": "582373",
+    "Fabricante": "Motorola",
+    "Velocidade": "2,5",
+    "Nucleos": "10",
+    "Armazenamento": "512"
+  }
+]
